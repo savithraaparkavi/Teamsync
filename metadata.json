@@ -1,0 +1,6 @@
+{
+  "name": "TeamSync",
+  "description": "Collaborative project management and fair contribution tracking tool for academic and hackathon teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
